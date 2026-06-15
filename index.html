@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+    <h1>Welcome to our website</h1>
+    <p>Visitor count: <span id="counter"></span></p>
+    </div>
+     <!-- jquerry cdn -->
+     <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+         
+     <script>
+         const counterdisplay = document.getElementById('counter');
+
+         let count = 0;
+         counterdisplay.innerText = count;
+
+         function incrementCounter(){
+            count++;
+            counterdisplay.innerText = count;
+         }
+         counterdisplay.innerText = count;
+
+         setInterval(incrementCounter, 100);
+     </script>
+</body>
+</html>
